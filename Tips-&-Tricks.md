@@ -9,7 +9,7 @@ For example, the following
     background-color: #00000077;
     border-radius: 100px;
     border: 1px solid #ffffff77;
-    color: var(--accent-color);
+    color: var(--accent-color); 
     height: 5em;
     width: 12em;
     backdrop-filter: blur(20px);
@@ -22,7 +22,7 @@ For example, the following
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    filter: drop-shadow(0 0 1rem var(--accent-color)); 
+    filter: drop-shadow(0 0 1rem var(--accent-color));
 }
 ```
 
@@ -32,4 +32,6 @@ will produce a digital clock effect like this:
 
 (requires [this](https://www.dafont.com/ds-digital.font) font)
 
-# More tips coming soon
+<hr>
+
+**_More tips coming soon!_**
