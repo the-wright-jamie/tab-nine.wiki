@@ -1,8 +1,4 @@
-**Index**
-
-- [Using your accent color](#using-your-accent-color)
-
-# Using your accent color
+# Using your chosen accent color
 
 The accent colour that you pick in the system settings for Tab Nine is available to be used in the custom CSS. In order to make use of it, use `var(--accent-color)` in place of a color. 
 
