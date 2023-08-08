@@ -34,4 +34,18 @@ will produce a digital clock effect like this:
 
 <hr>
 
+# Set font family discreetly from browser font
+
+Sometimes, you may want to have Tab Nine's UI be different from the sans-serif font you have set in your browser settings. If so, all you have to do is put the following at the top of your custom CSS:
+
+```css
+* {
+    font-family: "Comic Sans";
+}
+```
+
+Change the font family to whatever font you want that you have installed on your system. Google Fonts, and other similar systems, are also supported (this is standard CSS, so whatever you can do with that, you can do with this).
+
+<hr>
+
 **_More tips coming soon!_**
