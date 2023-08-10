@@ -43,8 +43,6 @@ will produce a digital clock effect like this:
 
 (requires [this](https://www.dafont.com/ds-digital.font) font)
 
-<hr>
-
 # Set font family discreetly from browser font
 by [@the-wright-jamie](https://github.com/the-wright-jamie)
 
@@ -57,8 +55,6 @@ Sometimes, you may want to have Tab Nine's UI be different from the sans-serif f
 ```
 
 Change the font family to whatever font you want that you have installed on your system. Google Fonts, and other similar systems, are also supported (this is standard CSS, so whatever you can do with that, you can do with this).
-
-<hr>
 
 **_More tips coming soon!_**
 
