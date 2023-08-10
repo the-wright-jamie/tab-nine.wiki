@@ -1,4 +1,15 @@
+Use the navigation bar on the right to help you navigate this document → → →
+
+# Contributing Tips
+
+_**We are accepting user-written tips!**_
+
+Do you have a tip that you think should be in here, or would be useful to others? Submit your tip ([written in valid GitHub Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)) in an [issue](https://github.com/the-wright-jamie/tab-nine/issues) and you will be credited for your contribution! As a note, you should write the raw markdown in a [code block](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting) so that it can be easily copied and pasted in here. See tips written by [@the-wright-jamie](https://github.com/the-wright-jamie) for examples of how tips should be written.
+
+All kinds of tips are welcome, be it cool CSS hacks or hidden features. Please note, however, that this is not a layout/ricing show case - if there is demand for that though we will open a new wiki page for it! If you do have something interesting that you would like to help others reproduce, you should post part of your riced build. Just don't post it all along side a config/CSS dump.
+
 # Using your chosen accent color
+by [@the-wright-jamie](https://github.com/the-wright-jamie)
 
 The accent colour that you pick in the system settings for Tab Nine is available to be used in the custom CSS. In order to make use of it, use `var(--accent-color)` in place of a color. 
 
@@ -35,6 +46,7 @@ will produce a digital clock effect like this:
 <hr>
 
 # Set font family discreetly from browser font
+by [@the-wright-jamie](https://github.com/the-wright-jamie)
 
 Sometimes, you may want to have Tab Nine's UI be different from the sans-serif font you have set in your browser settings. If so, all you have to do is put the following at the top of your custom CSS:
 
@@ -49,3 +61,5 @@ Change the font family to whatever font you want that you have installed on your
 <hr>
 
 **_More tips coming soon!_**
+
+Please feel free to contribute your own tips using the method described above!
