@@ -4,9 +4,11 @@ Use the navigation bar on the right to help you navigate this document → → �
 
 _**We are accepting user-written tips!**_
 
-Do you have a tip that you think should be in here, or would be useful to others? Submit your tip ([written in valid GitHub Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)) in an [issue](https://github.com/the-wright-jamie/tab-nine/issues) and you will be credited for your contribution! As a note, you should write the raw markdown in a [code block](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting) so that it can be easily copied and pasted in here. See tips written by [@the-wright-jamie](https://github.com/the-wright-jamie) for examples of how tips should be written.
+Do you have a tip that you think should be in here, or would be useful to others? Submit your tip in a [discussion under the 'Ideas' section](https://github.com/the-wright-jamie/tab-nine/discussions/categories/ideas) and you will be credited for your contribution! 
 
-All kinds of tips are welcome, be it cool CSS hacks or hidden features. Please note, however, that this is not a layout/ricing show case - [you should use the Show and Tell discussion board for that](https://github.com/the-wright-jamie/tab-nine/discussions/categories/show-and-tell). If you do have something interesting that you would like to help others reproduce, you should post part of your riced build. Just don't post it all along side a config/CSS dump.
+See:
+* tips written by [@the-wright-jamie](https://github.com/the-wright-jamie) for examples of how tips should be written.
+* [this discussion](https://github.com/the-wright-jamie/tab-nine/discussions/70) for how tips should be submitted.
 
 # Using your chosen accent color
 by [@the-wright-jamie](https://github.com/the-wright-jamie)
